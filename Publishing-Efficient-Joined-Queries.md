@@ -1,0 +1,3 @@
+Under construction...
+
+Look at [`index2.manual.es6` from the `pg-live-select` NPM package](https://github.com/numtel/pg-live-select/blob/master/src/index2.manual.es6) for an example.
