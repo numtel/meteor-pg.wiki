@@ -30,7 +30,7 @@ The following code listing provides a complete `Meteor.publish` function for thi
 
 > ECMAScript 6 'template strings' are used in the following example to make writing SQL queries in Javascript code much easier. [Read more about ES6 template strings](https://babeljs.io/docs/learn-es6/#template-strings) or check out [the `grigio:babel` package](https://github.com/grigio/meteor-babel/) for using ES6 with Meteor...
 
-> This example is [available on the `join_example` branch of the Postgres Leaderboard example app](https://github.com/numtel/meteor-pg-leaderboard/blob/join_example/leaderboard.es6#L107-164).
+> This example is [available on the `join_example` branch of the Postgres Leaderboard example app](https://github.com/numtel/meteor-pg-leaderboard/blob/join_example/leaderboard.es6#L105-172).
 
 ```javascript
 Meteor.publish('myClassScores', function(classId) {
